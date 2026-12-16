@@ -1,0 +1,62 @@
+NightreignFreeCam - camera livre (modo espectador) para ELDEN RING NIGHTREIGN
+=============================================================================
+
+Uso somente OFFLINE, iniciando o jogo pelo Mod Engine 3 (me3), que abre o jogo
+sem o anti-cheat. Nao use com o jogo aberto pelo Steam normal / online.
+Nenhum arquivo do jogo e alterado: o mod age so na memoria, enquanto o jogo roda.
+
+
+1) COMPILAR (uma vez so)
+------------------------
+De dois cliques em  compilar.bat
+Ele usa o seu Visual Studio e cria  NightreignFreeCam.dll  nesta pasta.
+Se aparecer erro, copie as mensagens da janela e mande para o Claude.
+
+
+2) JOGAR
+--------
+Com o Mod Engine 3 instalado e o Steam aberto, de dois cliques em
+NightreignFreeCam.me3  (ou arraste esse arquivo para o ME3 Manager).
+Mantenha juntos nesta pasta: a DLL, o .me3 e o .ini.
+
+
+3) COMANDOS (controle)
+----------------------
+L3 + R3 (apertar os dois analogicos)   troca de modo, nesta ordem:
+    desligado -> camera livre -> camera fixa -> desligado
+    (a tecla F8 do teclado faz o mesmo)
+
+Camera livre: o controle move a camera e o personagem fica parado.
+    Analogico esquerdo ......... andar para frente/tras e para os lados
+    Analogico direito .......... olhar
+    RT / LT .................... subir / descer
+    RB (segurar) ............... rapido
+    LB (segurar) ............... lento
+    Setas cima / baixo ......... aproximar / afastar o zoom
+    Setas direita / esquerda ... aumentar / diminuir a velocidade
+    Y (triangulo) .............. restaurar zoom e velocidade
+
+Camera fixa: a camera fica parada onde voce deixou e o controle volta para
+o personagem. Serve para se assistir jogando de fora.
+
+O jogo continua rodando em tempo real nos dois modos: os inimigos atacam
+o personagem normalmente.
+
+
+4) AJUSTES
+----------
+Abra  NightreignFreeCam.ini  no Bloco de Notas: velocidade, sensibilidade,
+inverter eixos, trocar o combo ou a tecla.
+
+
+5) SE ALGO NAO FUNCIONAR
+------------------------
+O mod escreve o que fez em  NightreignFreeCam.log  (nesta pasta).
+Mande esse arquivo para o Claude junto com a descricao do problema.
+- "nao achei a camera do jogo": o jogo foi atualizado e mudou por dentro.
+- O personagem anda junto com a camera: o bloqueio do controle falhou.
+- Frente/tras ou olhar invertidos: troque os "inverter" no .ini.
+
+Feito para a versao do jogo instalada em 11/12/2026 (executavel 1.3.3.0).
+Os pontos do jogo sao procurados por nome, entao atualizacoes pequenas
+tendem a continuar funcionando.
